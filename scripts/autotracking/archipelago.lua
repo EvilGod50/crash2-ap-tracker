@@ -26,12 +26,12 @@ function dump_table(o, depth)
 end
 
 if Highlight then
-    highlightstatus = {
+    HintStatus = {
+		[40] = Highlight.None,
 		[0] = Highlight.Unspecified,
+		[20] = Highlight.Avoid,
         [10] = Highlight.NoPriority,
-        [20] = Highlight.Avoid,
         [30] = Highlight.Priority,
-        [40] = Highlight.None,
     }
 end
 
@@ -47,16 +47,17 @@ function onClear(slotdata)
                 if loc_obj then
                     if loc:sub(1, 1) == "@" then
                         loc_obj.AvailableChestCount = loc_obj.ChestCount
-                        loc_obj.Highlight = 0
                     else
                         loc_obj.Active = false
-                    end
+					end
+				else
+					print ("onClear: could not find location object for code %s", loc)
                 end
             end
         end
     end
 	
-    -- reset items
+    -- reset items to fresh run default settings
 	Tracker:FindObjectForCode("Crystal").AcquiredCount = 0
 	Tracker:FindObjectForCode("BlueGem").Active = false
 	Tracker:FindObjectForCode("RedGem").Active = false
@@ -100,20 +101,13 @@ function onClear(slotdata)
 	warp_room_destinations(slotdata)
 	lifes = slotdata["life_count_checks"]
 	
-	player_id = Archipelago.PlayerNumber or -1
-	team_number = Archipelago.TeamNumber or 0
-	
-	if Archipelago.PlayerNumber > -1 then											
-		hints_id = "_read_hints_"..team_number.."_"..player_id
-		world_id = "Crash 2_"..team_number.."_"..player_id
-	    if Highlight then
-            Archipelago:SetNotify({hints_id, world_id})
-            Archipelago:Get({hints_id, world_id})		
-		else
-            Archipelago:SetNotify({hints_id})
-            Archipelago:Get({hints_id})
-        end
-    end
+	playerid = Archipelago.PlayerNumber or -1
+	teamnum = Archipelago.TeamNumber or -1
+	if AutoTracker:GetConnectionState("AP") == 3 or teamnum ~= nil or teamnum ~= -1 or playerid ~= nil or playerid ~= -1 then
+		hintkeys = { string.format("_read_hints_%s_%s", teamnum, playerid) }
+	end
+	Archipelago:SetNotify(hintkeys)
+	Archipelago:Get(hintkeys)
 end
 
 -- Setup Warp Room Rando
@@ -136,63 +130,77 @@ function onItem(index, item_id, item_name, player_number)
     CUR_INDEX = index;
 	local itemnospace = item_name:gsub("%s", "")
 	local itemtracker = Tracker:FindObjectForCode(itemnospace)
-	if (itemtracker) ~= nil then
+	if itemtracker ~= nil then
 		if itemtracker.Type == "toggle" then
 			itemtracker.Active = true
 		elseif itemtracker.Type == "consumable" then
 			itemtracker.AcquiredCount = itemtracker.AcquiredCount + itemtracker.Increment
-		else
-			print ("onItem: failed to find item code", item_code, itemtracker.Type)
 		end
+	else
+		print ("onItem: could not find item mapping for id %s", itemnospace)
 	end	
 end
 
 function onLocation(location_id, location_name)
     local l = LOCATION_MAPPING[location_id]
     if not l or not l[1] then
-        print ("onLocation: failed to find location code", location_id, location_name)
+        print ("onLocation: could not find location mapping for id %s", location_id)
         return
     end
 
     for _, location in pairs(l) do
-        local location_obj = Tracker:FindObjectForCode(location)
-        if location_obj then
+        local locationobj = Tracker:FindObjectForCode(location)
+        if locationobj then
             if location:sub(1, 1) == "@" then
-                location_obj.AvailableChestCount = location_obj.AvailableChestCount - 1
+                locationobj.AvailableChestCount = locationobj.AvailableChestCount - 1
             else
-                location_obj.Active = false
+                locationobj.Active = false
             end
         else
-            print ("onLocation: failed to find location object", location)
+            print ("onLocation: could not find object for code %s", location)
         end
     end
 end
 
-function onNotify(key, value, old_value)
+function onHintsUpdate(key, value, oldvalue)
     if value ~= nil and value ~= 0 then
-        if key == hints_id then
-			for _, hint in ipairs(value) do
-				updateHints(hint.location, hint.status)
-			end
-		end
-    end
-end
-				 
-function onNotifyLaunch(key, value)
-    onNotify(key, value)
-end
-
-function updateHints(locationnum, status)
-	local locations = LOCATION_MAPPING[locationnum]
-    for _, location in ipairs(locations) do
-        local obj = Tracker:FindObjectForCode(location)
-		obj.Highlight = highlightstatus[status]
+        updateHint(value)
 	end
+end
+function updateHint(hints)
+	if not Highlight then
+		return 
+	end
+    
+    for _, locations in pairs(LOCATION_MAPPING) do
+        for _, location in pairs(locations) do
+            if location:sub(1, 1) == "@" then
+                local obj = Tracker:FindObjectForCode(location)
+                obj.Highlight = 0
+            end
+        end
+    end
+    
+    for _, hint in ipairs(hints) do
+        if hint.finding_player == playerid then
+            local mapping = LOCATION_MAPPING[hint.location]
+            val = HintStatus[hint.status]
+            local locations = (type(mapping) == "table") and mapping or { mapping }
+            for _, location in ipairs(locations) do
+                if location:sub(1, 1) == "@" then
+                    local obj = Tracker:FindObjectForCode(location)
+                    if hint.found == false then
+                        obj.Highlight = val
+                    end
+                end
+            end
+        end
+    end
 end
 	   
 Archipelago:AddClearHandler("clear handler", onClear)
 Archipelago:AddItemHandler("item handler", onItem)
 Archipelago:AddLocationHandler("location handler", onLocation)
 
-Archipelago:AddSetReplyHandler("notify handler", onNotify)
-Archipelago:AddRetrievedHandler("notify launch handler", onNotifyLaunch)
+Archipelago:AddRetrievedHandler("retrieved handler", onHintsUpdate)
+Archipelago:AddSetReplyHandler("set reply handler", onHintsUpdate)

@@ -739,7 +739,7 @@
 				},
                 {
 					"name": "Hang Eight Bonus Part 2 Bundle (4 Wumpas)",
-					"access_rules": ["jetboard, ^$abilitylocklogic|hangeight|bonus2-4^"],
+					"access_rules": ["jetboard, ^$abilitylocklogic|hangeight|bonus2-4"],
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
@@ -1158,24 +1158,24 @@
 				},
                 {
 					"name": "Snow Biz Red Gem Path After Icicle Bundle (6 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path After Icicle Wumpa",
 					"item_count": 6,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Around Arrow Crate Bundle (6 Wumpas)",
-					"access_rules": ["RedGem, ^$abilitylocklogic|snowbiz|redgem"],
+					"access_rules": ["RedGem, ^$abilitylocklogic|snowbiz|arrow"],
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Around Arrow Crate Wumpa",
 					"item_count": 6,
-					"access_rules": ["RedGem, ^$abilitylocklogic|snowbiz|redgem"],
+					"access_rules": ["RedGem, ^$abilitylocklogic|snowbiz|arrow"],
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
@@ -1213,112 +1213,112 @@
 				},
                 {
 					"name": "Snow Biz Red Gem Path Between Crates Bundle (3 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Between Crates Wumpa",
 					"item_count": 3,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Between Jumps Bundle (2 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Between Jumps Wumpa",
 					"item_count": 2,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Between TNT Part 1 Bundle (6 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Between TNT Part 1 Wumpa",
 					"item_count": 6,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Between TNT Part 2 Bundle (6 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Between TNT Part 2 Wumpa",
 					"item_count": 6,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Big Wumpa X Part 1 Bundle (5 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Big Wumpa X Part 1 Wumpa",
 					"item_count": 5,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Big Wumpa X Part 2 Bundle (6 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Big Wumpa X Part 2 Wumpa",
 					"item_count": 6,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Big Wumpa X Part 3 Bundle (8 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Big Wumpa X Part 3 Wumpa",
 					"item_count": 8,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Big Wumpa X Part 4 Bundle (5 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Big Wumpa X Part 4 Wumpa",
 					"item_count": 5,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Big Wumpa X Part 5 Bundle (6 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Big Wumpa X Part 5 Wumpa",
 					"item_count": 6,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Big Wumpa X Part 6 Bundle (10 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Big Wumpa X Part 6 Wumpa",
 					"item_count": 10,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
@@ -1345,145 +1345,145 @@
 				},
                 {
 					"name": "Snow Biz Red Gem Path Jump 3 Bundle (9 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Jump 3 Wumpa",
 					"item_count": 9,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Jump 4 Bundle (8 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Jump 4 Wumpa",
 					"item_count": 8,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Jump 5 Part 1 Bundle (8 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Jump 5 Part 1 Wumpa",
 					"item_count": 8,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Jump 5 Part 2 Bundle (7 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Jump 5 Part 2 Wumpa",
 					"item_count": 7,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Jump 6 Bundle (8 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Jump 6 Wumpa",
 					"item_count": 8,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Jump 7 Part 1 Bundle (6 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Jump 7 Part 1 Wumpa",
 					"item_count": 6,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Jump 7 Part 2 Bundle (5 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Jump 7 Part 2 Wumpa",
 					"item_count": 5,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Jump 8 Bundle (8 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Jump 8 Wumpa",
 					"item_count": 8,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Over Nitro 2 Bundle (7 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Over Nitro 2 Wumpa",
 					"item_count": 7,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Over Nitro 3 Bundle (3 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Over Nitro 3 Wumpa",
 					"item_count": 3,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Wumpa Triangle Part 1 Bundle (6 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Wumpa Triangle Part 1 Wumpa",
 					"item_count": 6,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Wumpa Triangle Part 2 Bundle (8 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Wumpa Triangle Part 2 Wumpa",
 					"item_count": 8,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Wumpa Triangle Part 3 Bundle (6 Wumpas)",
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Snow Biz Red Gem Path Wumpa Triangle Part 3 Wumpa",
 					"item_count": 6,
-					"access_rules": "RedGem",
+					"access_rules": "RedGem, ^$abilitylocklogic|snowbiz|redgem",
 					"visibility_rules": "$wumpasanity|full"
 				}
 			],
@@ -2279,7 +2279,7 @@
 					"name": "Clear Gem (Box Gem)",
 					"chest_unopened_img": "images/items/ClearGem.png",
 					"chest_opened_img": "images/locations/ClearGemOff.png",
-					"access_rules": ["jetboard, ^$abilitylocklogic|plantfood|boxgem"]
+					"access_rules": ["jetboard, ^$abilitylocklogic|plantfood|general"]
 				},
 				{
 					"name": "Yellow Gem",
@@ -2330,46 +2330,46 @@
 				},
                 {
 					"name": "Plant Food Bonus Above Small Platform Bundle (8 Wumpas)",
-					"access_rules": ["jetboard, ^$abilitylocklogic|plantfood|boxgem"],
+					"access_rules": ["jetboard, ^$abilitylocklogic|plantfood|bonus"],
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Plant Food Bonus Above Small Platform Wumpa",
 					"item_count": 8,
-					"access_rules": ["jetboard, ^$abilitylocklogic|plantfood|boxgem"],
+					"access_rules": ["jetboard, ^$abilitylocklogic|plantfood|bonus"],
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Plant Food Bonus Platform Hops Part 1 Bundle (6 Wumpas)",
-					"access_rules": ["jetboard, ^$abilitylocklogic|plantfood|bonus"],
+					"access_rules": ["jetboard, ^$abilitylocklogic|plantfood|general"],
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Plant Food Bonus Platform Hops Part 1 Wumpa",
 					"item_count": 6,
-					"access_rules": ["jetboard, ^$abilitylocklogic|plantfood|bonus"],
+					"access_rules": ["jetboard, ^$abilitylocklogic|plantfood|general"],
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Plant Food Bonus Platform Hops Part 2 Bundle (7 Wumpas)",
-					"access_rules": ["jetboard, ^$abilitylocklogic|plantfood|bonus"],
+					"access_rules": ["jetboard, ^$abilitylocklogic|plantfood|general"],
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Plant Food Bonus Platform Hops Part 2 Wumpa",
 					"item_count": 7,
-					"access_rules": ["jetboard, ^$abilitylocklogic|plantfood|bonus"],
+					"access_rules": ["jetboard, ^$abilitylocklogic|plantfood|general"],
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
 					"name": "Plant Food Bonus Platform Hops Part 3 Bundle (9 Wumpas)",
-					"access_rules": ["jetboard, ^$abilitylocklogic|plantfood|bonus"],
+					"access_rules": ["jetboard, ^$abilitylocklogic|plantfood|general"],
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Plant Food Bonus Platform Hops Part 3 Wumpa",
 					"item_count": 9,
-					"access_rules": ["jetboard, ^$abilitylocklogic|plantfood|bonus"],
+					"access_rules": ["jetboard, ^$abilitylocklogic|plantfood|general"],
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
@@ -2456,13 +2456,13 @@
 				},
                 {
 					"name": "Sewer or Later Bonus Under Metal Boxes 2 Bundle (4 Wumpas)",
-					"access_rules": "^$abilitylocklogic|sewerorlater|bonus",
+					"access_rules": "^$abilitylocklogic|sewerorlater|metalboxes2",
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Sewer or Later Bonus Under Metal Boxes 2 Wumpa",
 					"item_count": 4,
-					"access_rules": "^$abilitylocklogic|sewerorlater|bonus",
+					"access_rules": "^$abilitylocklogic|sewerorlater|metalboxes2",
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
@@ -2667,7 +2667,7 @@
 					"name": "Clear Gem (Box Gem)",
 					"chest_unopened_img": "images/items/ClearGem.png",
 					"chest_opened_img": "images/locations/ClearGemOff.png",
-					"access_rules": ["$levelaccess|roadtoruin, [roadtoruingem], ^$abilitylocklogic|roadtoruin|boxgem", "$levelaccess|digginit, ^$abilitylocklogic|digginit|secret, ^$abilitylocklogic|roadtoruin|boxgem"],
+					"access_rules": ["$levelaccess|roadtoruin, [roadtoruingem], ^$abilitylocklogic|roadtoruin|boxgem", "$levelaccess|digginit, ^$abilitylocklogic|digginit|secret"],
 				},
 				{
 					"name": "Clear Gem (Death Route)",
@@ -2804,13 +2804,13 @@
 				},
                 {
 					"name": "Road to Ruin Secret Entrance Cube Stash Bundle (1 Wumpas)",
-					"access_rules": ["$levelaccess|roadtoruin, [roadtoruingem], ^$abilitylocklogic|roadtoruin|boxgem", "$levelaccess|digginit, ^$abilitylocklogic|digginit|secret, ^$abilitylocklogic|roadtoruin|boxgem"],
+					"access_rules": ["$levelaccess|roadtoruin, [roadtoruingem], ^$abilitylocklogic|roadtoruin|boxgem", "$levelaccess|digginit, ^$abilitylocklogic|digginit|secret"],
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Road to Ruin Secret Entrance Cube Stash Wumpa",
 					"item_count": 1,
-					"access_rules": ["$levelaccess|roadtoruin, [roadtoruingem], ^$abilitylocklogic|roadtoruin|boxgem", "$levelaccess|digginit, ^$abilitylocklogic|digginit|secret, ^$abilitylocklogic|roadtoruin|boxgem"],
+					"access_rules": ["$levelaccess|roadtoruin, [roadtoruingem], ^$abilitylocklogic|roadtoruin|boxgem", "$levelaccess|digginit, ^$abilitylocklogic|digginit|secret"],
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
@@ -2838,7 +2838,7 @@
 					"name": "Un-Bearable Secret Area Upper Path Life",
 					"chest_unopened_img": "images/locations/Life.png",
 					"chest_opened_img": "images/locations/LifeOff.png",
-					"access_rules": ["[$polarlogic|normal], ^$abilitylocklogic|un-bearable|general"],
+					"access_rules": ["[$polarlogic|normal], ^$abilitylocklogic|un-bearable|platform"],
 					"visibility_rules": "lifesanity"
 				},
 				{
@@ -2871,7 +2871,7 @@
 					"name": "Secret Exit",
 					"chest_unopened_img": "images/locations/LevelExit.png",
 					"chest_opened_img": "images/locations/LevelExitOff.png",
-					"access_rules": ["[$polarlogic|lunatic], ^$abilitylocklogic|un-bearable|exit"]
+					"access_rules": ["[$polarlogic|lunatic], ^$abilitylocklogic|un-bearable|secretexit"]
 				}
 			],
 			"map_locations": [{
@@ -3162,13 +3162,13 @@
 				},
                 {
 					"name": "Un-Bearable Secret Area High Platforms Jump Bundle (8 Wumpas)",
-					"access_rules": ["[$polarlogic|normal], ^$abilitylocklogic|un-bearable|general"],
+					"access_rules": ["[$polarlogic|normal], ^$abilitylocklogic|un-bearable|platform"],
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Un-Bearable Secret Area High Platforms Jump Wumpa",
 					"item_count": 8,
-					"access_rules": ["[$polarlogic|normal], ^$abilitylocklogic|un-bearable|general"],
+					"access_rules": ["[$polarlogic|normal], ^$abilitylocklogic|un-bearable|platform"],
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
@@ -5319,7 +5319,7 @@
 					"name": "Spaced Out High Above Moving Platform Life",
 					"chest_unopened_img": "images/locations/Life.png",
 					"chest_opened_img": "images/locations/LifeOff.png",
-					"access_rules":	["^$abilitylocklogic|spacedout|general"],
+					"access_rules":	["^$abilitylocklogic|spacedout|platform"],
 					"visibility_rules": "lifesanity"					
 				},
 				{
@@ -5405,13 +5405,13 @@
 				},
                 {
 					"name": "Spaced Out High Above Moving Platform Bundle (4 Wumpas)",
-					"access_rules":	["^$abilitylocklogic|spacedout|platform"],
+					"access_rules":	["^$abilitylocklogic|spacedout|general"],
 					"visibility_rules": "$wumpasanity|bundle"
 				},
                 {
 					"name": "Spaced Out High Above Moving Platform Wumpa",
 					"item_count": 4,
-					"access_rules":	["^$abilitylocklogic|spacedout|platform"],
+					"access_rules":	["^$abilitylocklogic|spacedout|general"],
 					"visibility_rules": "$wumpasanity|full"
 				},
                 {
@@ -5488,7 +5488,7 @@
 		},
 		{
 			"name": "Totally Bear",
-			"access_rules": ["$levelaccess|un-bearable, [$polarlogic|lunatic], ^$abilitylocklogic|un-bearable|exit"],
+			"access_rules": ["$levelaccess|un-bearable, [$polarlogic|lunatic], ^$abilitylocklogic|un-bearable|secretexit"],
 			"sections": [
 				{
 					"name": "Clear Gem (Box Gem)",
@@ -5511,7 +5511,7 @@
 		},
 		{
 			"name": "Totally Bear Wumpa Fruit",
-			"access_rules": ["$levelaccess|un-bearable, [$polarlogic|lunatic], ^$abilitylocklogic|un-bearable|exit"],
+			"access_rules": ["$levelaccess|un-bearable, [$polarlogic|lunatic], ^$abilitylocklogic|un-bearable|secretexit"],
 			"sections": [
 				{
 					"name": "Totally Bear After Third Checkpoint Bundle (3 Wumpas)",
@@ -5858,7 +5858,7 @@
 				{
 					"name": "Cortex Defeated (Goal)",
 					"chest_unopened_img": "/images/locations/Cortex.png",
-					"access_rules": ["Crystal:25, ^$abilitylocklogic|komodo"]
+					"access_rules": ["Crystal:25, jetpack, ^$abilitylocklogic|komodo"]
 				}
 			],
 			"map_locations": [{
