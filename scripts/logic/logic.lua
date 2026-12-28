@@ -98,7 +98,7 @@ function abilitylocklogic(level, loc)
 			elseif loc == "secret2wall" then
 				if has("slide") and has("jumpspin") and (has("crouchjump") or has("slidejump")) then
 					return true
-				elseif has("crouchjump") or has("slide") and has("slidejump") then
+				else
 					return AccessibilityLevel.SequenceBreak
 				end
 			elseif loc == "secretstash" then
@@ -184,7 +184,7 @@ function abilitylocklogic(level, loc)
 			elseif loc == "jump" then
 				if has("slam") then
 					return true
-				elseif has("slam") or (has("slide") and has("slidejump")) then
+				elseif has("slam") or has("slide") or has("groundspin") or has("jumpspin") or has("crouchjump") and has("highjumpspin") then
 					return AccessibilityLevel.SequenceBreak
 				end
 			end
@@ -276,7 +276,7 @@ function abilitylocklogic(level, loc)
 					return AccessibilityLevel.SequenceBreak
 				end
 			elseif loc == "general" then
-				if (has("slide") or has("groundspin") or has("jumpspin") or (has("crouchjump") and has("highjumpspin"))) and (has("slam") or (has("slide") and has("slidejump")) or hnas("crouchjump")) then
+				if (has("slide") or has("groundspin") or has("jumpspin") or (has("crouchjump") and has("highjumpspin"))) and (has("slam") or (has("slide") and has("slidejump")) or has("crouchjump")) then
 					return true
 				elseif has("slam") or has("slide") or has("groundspin") or has("jumpspin") or (has("crouchjump") and has("highjumpspin")) then
 					return AccessibilityLevel.SequenceBreak
@@ -420,7 +420,7 @@ function abilitylocklogic(level, loc)
 			if loc == "boxgem" then
 				if has("slide") and has("slidejump") or has("crouchjump") and has("highjumpspin") then
 					return true
-				elseif has("slam") or has("slide") or has("groundspin") or has("jumpspin") or (has("crouchjump") and has("highjumpspin")) then
+				elseif has("slide") or has("groundspin") or has("jumpspin") or has("crouchjump") and has("highjumpspin") then
 					return AccessibilityLevel.SequenceBreak
 				end
 			elseif loc == "general" then
@@ -528,7 +528,7 @@ function abilitylocklogic(level, loc)
 			elseif loc == "ring2" then
 				if has("slam") and has("slide") and has("slidejump") and has("highjumpspin") or has("jetpack") then
 					return true
-				elseif has("slam") or (has("slide") and has("slidejump") and has("highjumpspin")) or has("jetpack") then
+				else
 					return AccessibilityLevel.SequenceBreak
 				end
 			elseif loc == "exit" then
@@ -671,10 +671,6 @@ function abilitylocklogic(level, loc)
 				if has("slide") and has("slidejump") or has("slam") or (has("crouchjump") and (has("groundspin") or has("jumpspin") or has("highjumpspin"))) then
 					return true
 				end
-			elseif loc == "secret2wall" then
-				if has("crouchjump") or has("slide") and has("slidejump") then
-					return true
-				end
 			elseif loc == "secretstash" then
 				if has("crouchjump") or (has("slide") and has("slidejump")) or has("slam") then
 					return true
@@ -726,7 +722,7 @@ function abilitylocklogic(level, loc)
 					return true
 				end
 			elseif loc == "jump" then
-				if has("slam") or (has("slide") and has("slidejump")) then
+				if has("slam") or has("slide") or has("groundspin") or has("jumpspin") or has("crouchjump") and has("highjumpspin") then
 					return true
 				end
 			end
@@ -828,7 +824,7 @@ function abilitylocklogic(level, loc)
 			end
 		elseif level == "coldhardcrash" then
 			if loc == "boxgem" then
-				if has("slam") or has("slide") or has("groundspin") or has("jumpspin") or (has("crouchjump") and has("highjumpspin")) then
+				if has("slide") or has("groundspin") or has("jumpspin") or has("crouchjump") and has("highjumpspin") then
 					return true
 				end
 			elseif loc == "general" then
@@ -867,10 +863,6 @@ function abilitylocklogic(level, loc)
 		elseif level == "rockit" then
 			if loc == "boxgem" then
 				if has("slam") or has("jumpspin") or has("highjumpspin") and (has("crouchjump") or (has("slide") and has("slidejump"))) or has("jetpack") then
-					return true
-				end
-			elseif loc == "ring2" then
-				if has("slam") or (has("slide") and has("slidejump") and has("highjumpspin")) or has("jetpack") then
 					return true
 				end
 			else

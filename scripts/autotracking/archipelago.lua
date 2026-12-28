@@ -141,7 +141,7 @@ function onItem(index, item_id, item_name, player_number)
 	end	
 end
 
-function onLocation(location_id, location_name)
+function onLocation(location_id, location_name)	
     local l = LOCATION_MAPPING[location_id]
     if not l or not l[1] then
         print ("onLocation: could not find location mapping for id %s", location_id)
